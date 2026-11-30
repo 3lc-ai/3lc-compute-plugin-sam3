@@ -85,7 +85,7 @@ umap = [
 
 [[package]]
 name = "3lc-compute-plugin-sam3"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "." }
 dependencies = [
     { name = "3lc" },
